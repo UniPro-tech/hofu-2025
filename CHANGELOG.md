@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.2](https://github.com/UniPro-tech/hofu-2025/compare/v1.4.1...v1.4.2) (2026-12-31)
+
+
+### Bug Fixes
+
+* update workflow ([7e8b4ac](https://github.com/UniPro-tech/hofu-2025/commit/7e8b4acff4cc09aa7c6b5fb9a875b7bc4aff9b55))
+
 ## [1.4.1](https://github.com/UniPro-tech/hofu-2025/compare/v1.4.0...v1.4.1) (2026-12-31)
 
 
