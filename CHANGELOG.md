@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.4.3](https://github.com/UniPro-tech/hofu-2025/compare/v1.4.2...v1.4.3) (2026-12-31)
+
+
+### Bug Fixes
+
+* branch name ([b7c5e39](https://github.com/UniPro-tech/hofu-2025/commit/b7c5e39232baeff09530d39b6774353ce4147e16))
+* branch name ([0815a14](https://github.com/UniPro-tech/hofu-2025/commit/0815a14ebc19efddd4886eb4e845c913a52737ea))
+
 ## [1.4.2](https://github.com/UniPro-tech/hofu-2025/compare/v1.4.1...v1.4.2) (2026-12-31)
 
 
