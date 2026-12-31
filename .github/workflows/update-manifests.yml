@@ -3,7 +3,7 @@ name: Update Kubernetes Manifests
 on:
   push:
     branches:
-      - master
+      - main
 
 jobs:
   wait-workflow:
